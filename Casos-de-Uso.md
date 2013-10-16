@@ -1,1 +1,12 @@
 # Casos de Uso
+
+## Descrição dos Atores
+
+### Funcionário
+Qualquer funcionário da FCI pode se enquadrar nesta categoria. É capaz de notificar ausências de professores.
+
+### Professor
+É uma especialização de um Funcionário. Além das capacidades do funcionário, no âmbito do sistema, é capaz de aceitar ou rejeitar (e justificar, no último caso) pedidos de alocação.
+
+### Administrador
+Um administrador pode gerenciar as notificações de ausência solicitando a alocação de professores, alocando professores e cancelando aulas, além de poder extrair os relatórios disponíveis
