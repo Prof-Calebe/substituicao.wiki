@@ -31,11 +31,11 @@ Um administrador pode gerenciar as notificações de ausência solicitando a alo
 <table>
    <tr><td colspan="2"><b>Fluxo Principal</b></td></tr>
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
-   <tr><td>Ator clica no botão "Nova Notificação de Ausência".</td><td></td></tr>
-   <tr><td></td><td>Sistema exibe formulário de nova notificação de ausência.</td></tr>
-   <tr><td>Ator seleciona o professor ausente.</td><td></td></tr>
-   <tr><td></td><td>Sistema popula grade do professor.</td></tr>
-   <tr><td>Ator informa período(s) de ausência e o motivo</td><td></td></tr>
-   <tr><td>Ator clica em "confirmar".</td><td></td></tr>
-   <tr><td></td><td>Sistema grava nova notificação de ausência com status "Aguardando Alocação"</td></tr>
+   <tr><td>1. Ator clica no botão "Nova Notificação de Ausência".</td><td></td></tr>
+   <tr><td></td><td>2. Sistema exibe formulário de nova notificação de ausência.</td></tr>
+   <tr><td>3. Ator seleciona o professor ausente.</td><td></td></tr>
+   <tr><td></td><td>4. Sistema popula grade do professor.</td></tr>
+   <tr><td>5. Ator informa período(s) de ausência e o motivo</td><td></td></tr>
+   <tr><td>6. Ator clica em "confirmar".</td><td></td></tr>
+   <tr><td></td><td>7. Sistema grava nova notificação de ausência com status "Aguardando Alocação"</td></tr>
 </table>
