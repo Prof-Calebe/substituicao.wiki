@@ -10,3 +10,11 @@ Qualquer funcionário da FCI pode se enquadrar nesta categoria. É capaz de noti
 
 ### Administrador
 Um administrador pode gerenciar as notificações de ausência solicitando a alocação de professores, alocando professores e cancelando aulas, além de poder extrair os relatórios disponíveis
+
+## Casos de Uso
+
+###
+AAA
+
+####
+aaa
