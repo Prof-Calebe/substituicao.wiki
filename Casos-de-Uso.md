@@ -27,3 +27,15 @@ Um administrador pode gerenciar as notificações de ausência solicitando a alo
    <tr><td><b>Pontos de Inclusão</b></td><td></td></tr>
    <tr><td><b>Pontos de Extensão</b></td><td></td></tr>
 </table>
+
+<table>
+   <tr><td colspan="2"><b>Fluxo Principal</b></td></tr>
+   <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
+   <tr><td>Ator clica no botão "Nova Notificação de Ausência".</td><td></td></tr>
+   <tr><td></td><td>Sistema exibe formulário de nova notificação de ausência.</td></tr>
+   <tr><td>Ator seleciona o professor ausente.</td><td></td></tr>
+   <tr><td></td><td>Sistema popula grade do professor.</td></tr>
+   <tr><td>Ator informa período(s) de ausência e o motivo</td><td></td></tr>
+   <tr><td>Ator clica em "confirmar".</td><td></td></tr>
+   <tr><td></td><td>Sistema grava nova notificação de ausência com status "Aguardando Alocação"</td></tr>
+</table>
