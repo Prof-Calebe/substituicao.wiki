@@ -13,8 +13,9 @@ Um administrador pode gerenciar as notificações de ausência solicitando a alo
 
 ## Casos de Uso
 
-###
-AAA
-
-####
-aaa
+### CSU01 - Notificar Ausência
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
