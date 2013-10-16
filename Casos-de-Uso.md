@@ -39,3 +39,11 @@ Um administrador pode gerenciar as notificações de ausência solicitando a alo
    <tr><td>6. Ator clica em "confirmar".</td><td></td></tr>
    <tr><td></td><td>7. Sistema grava nova notificação de ausência com status "Aguardando Alocação"</td></tr>
 </table>
+
+<table>
+   <tr><td colspan="2"><b>Fluxo De Exceção - Passo 6</b></td></tr>
+   <tr><td colspan="2">Condição: Ator não informa um motivo.</td></tr>
+   <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
+   <tr><td></td><td>Sistema informa ao ator que o campo é obrigatório.</td></tr>
+   <tr><td></td><td>Retorna ao passo 5.</td></tr>
+</table>
