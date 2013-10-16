@@ -29,9 +29,9 @@
 </table>
 
 <table>
-   <tr><td colspan="2"><b>Fluxo De Exceção - Passo 6</b></td></tr>
-   <tr><td colspan="2">Condição: Ator não informa um motivo.</td></tr>
+   <tr><td colspan="2"><b>Fluxo De Exceção - Passo 5</b></td></tr>
+   <tr><td colspan="2">Condição: Não existem professores compatíveis.</td></tr>
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
-   <tr><td></td><td>6.1 Sistema informa ao ator que o campo é obrigatório.</td></tr>
-   <tr><td></td><td>6.2 Retorna ao passo 5.</td></tr>
+   <tr><td></td><td>6.1 Sistema informa ao ator que não existem professores com grade compatível.</td></tr>
+   <tr><td></td><td>6.2 Retorna ao passo 4.</td></tr>
 </table>
