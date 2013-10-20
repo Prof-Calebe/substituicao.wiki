@@ -1,0 +1,9 @@
+# Estratégia de Teste
+
+* Testes de Unidade serão desenvolvidos em conjunto com o sistema em uma abordagem test-first utilizando técnicas de Test Driven Development (TDD).
+* Serão utilizados testes desenvolvidos em JUnit para todos os testes unitários.
+* Testes unitários serão realizados nas camadas de Domínio e Serviços da aplicação.
+* Poderão ser utilizados Mocks para simplificação e desacoplamento de testes dentro de uma mesma camada (i.e. porções da camada de domínio poderão ser "mockadas" em outros testes de domínio). Em testes de camadas superiores (e.g. Serviços) as camadas inferiores (e.g. Domínio) serão utilizados sempre concretas.
+* Todos os testes envolvendo interface gráfica com o usuário serão realizados "manualmente", com execução e coleta de evidências.
+* O critério imediato de aceite de um commit é ter todos os testes unitários passando.
+* Deve-se obter 95% de statement-coverage nas camadas de domínio e serviços com esta estratégia de testes.
