@@ -20,3 +20,5 @@ Todos os testes descritos neste projeto pressupõe como configuração incial de
 * [CST07 : Efetuar Realocação - Confirmar](https://github.com/Prof-Calebe/substituicao/wiki/CST07)
 * [CST08 : Efetuar Realocação - Cancelar](https://github.com/Prof-Calebe/substituicao/wiki/CST08)
 * [CST09 : Efetuar Realocação - Sem Professores Disponíveis](https://github.com/Prof-Calebe/substituicao/wiki/CST09)
+* [CST10 : Aceitar Alocação](https://github.com/Prof-Calebe/substituicao/wiki/CST10)
+* [CST11 : Rejeitar Alocação](https://github.com/Prof-Calebe/substituicao/wiki/CST11)
