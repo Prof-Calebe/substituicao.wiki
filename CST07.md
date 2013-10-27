@@ -1,7 +1,7 @@
 ## CST07 : Efetuar Realocação - Confirmar
 
 ### Caso de Uso Relacionado
-CSU04
+CSU03
 
 ### Ambiente
 * Deve ser alterada a grade do Professor1 para não possuir aulas na 2a Feira no horário das 18:30 às 20:00
