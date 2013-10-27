@@ -14,6 +14,7 @@ Todos os testes descritos neste projeto pressupõe como configuração incial de
 * [CST01 : Notificação de Ausência - Único Horário](https://github.com/Prof-Calebe/substituicao/wiki/CST01)
 * [CST02 : Notificação de Ausência - Dia Inteiro](https://github.com/Prof-Calebe/substituicao/wiki/CST02)
 * [CST03 : Notificação de Ausência - Sem Motivo](https://github.com/Prof-Calebe/substituicao/wiki/CST03)
-* [CST04 : Efetuar Alocação](https://github.com/Prof-Calebe/substituicao/wiki/CST04)
-
+* [CST04 : Efetuar Alocação - Confirmar](https://github.com/Prof-Calebe/substituicao/wiki/CST04)
+* [CST05 : Efetuar Alocação - Cancelar](https://github.com/Prof-Calebe/substituicao/wiki/CST04)
+* [CST06 : Efetuar Alocação - Sem Professores Disponíveis](https://github.com/Prof-Calebe/substituicao/wiki/CST04)
 
