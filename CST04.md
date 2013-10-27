@@ -1,4 +1,4 @@
-## CST04 : Efetuar Alocação
+## CST04 : Efetuar Alocação - Confirmar
 
 ### Caso de Uso Relacionado
 CSU02
