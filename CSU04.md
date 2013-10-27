@@ -31,3 +31,10 @@
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
    <tr><td></td><td>5.1 Fim do Caso de Uso.</td></tr>
 </table>
+
+<table>
+   <tr><td colspan="2"><b>Fluxo De Exceção - Passo 5</b></td></tr>
+   <tr><td colspan="2">Condição: Ator clica no botão "Rejeitar Substituição".</td></tr>
+   <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
+   <tr><td></td><td>5.1 Sistema retorna a alocação para "Alocação Pendente".</td></tr>
+</table>
