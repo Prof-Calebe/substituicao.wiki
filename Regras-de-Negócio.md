@@ -8,3 +8,30 @@ Uma notificação de ausência tramita pelos seguintes status tendo as seguintes
 * "Pendente Alocação": Estado após a criação. É possível alocar um professor ou cancelar a aula.
 * "Pendente Confirmação": Estado após a alocação de um professor. É possível realocar outro professor ou cancelar a aula.
 * "Confirmado": Estado após um professor confirmar a alocação. Não são permitidas mudanças. <TODO> Está certo?
+
+## RN03 - Autenticação no Sistema
+Apenas Funcionários da FCI cadastrados podem fazer login no sistema.
+
+## RN04 - Tipos de Alocação de Professor
+Deve ser possível alocar um professor em qualquer período do dia  (matutino/vespertino/noturno), ou integral.
+
+## RN05 - Cancelamento de Aulas
+Deve ser possível o Administrador cancelar aula de algum professor ou de algum período.
+
+## RN06 - Ausência de Professor
+Deve ser possível que o Professor determine sua ausência por um período.
+
+## RN07 - Cadastro de Grades e Janelas de Disponibilidade
+Administradores do sistema deverão efetuar o cadastro das grades de cada professor, e serão responsáveis pela manutenção destes dados.  
+
+## RN08 - Criação e Emissão de Relatórios
+O Sistema deve ser capaz de emitir os seguintes relatórios:
+* "Relatório das Alocações Por Dia"
+* "Relatório de Substituições Detalhadas, realizadas por cada professor substituto"
+* "relatório de Quantidade de Substituições por Professor"
+
+## RN09 - Gestão de Usuários no Sistema
+Apenas Funcionários da FCI com perfil de Administrador poderão cadastrar ou editar os usuários no sistema.
+
+## RN10 - Realocação do Professor Substituto
+Deve ser possível realocar o professor disponível que substituiria o professor ausente.
