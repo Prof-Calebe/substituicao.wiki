@@ -35,3 +35,9 @@ Apenas Funcionários da FCI com perfil de Administrador poderão cadastrar ou ed
 
 ## RN10 - Realocação do Professor Substituto
 Deve ser possível realocar o professor disponível que substituiria o professor ausente.
+
+## RN11 - Indicação de Professores para Alocação
+É possível o professor que irá se ausentar, indicar professores para substituí-lo.
+
+## RN12 - Notificar que o Professor Foi Alocado
+O professor deve ser notificado que ele foi alocado, via e-mail.
