@@ -23,7 +23,7 @@
 </table>
 
 <table>
-   <tr><td colspan="2"><b>Fluxo De Exceção - Passo 6</b></td></tr>
+   <tr><td colspan="2"><b>Fluxo De Alternativo - Passo 6</b></td></tr>
    <tr><td colspan="2">Condição: Usuário cancela a confirmação.</td></tr>
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
    <tr><td>3.1 O usuário rejeita a confirmação do cancelamento.</td><td></td></tr>
