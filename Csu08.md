@@ -24,7 +24,7 @@
 </table>
 
 <table>
-   <tr><td colspan="2"><b>Fluxo Alternativo - Passo 6</b></td></tr>
+   <tr><td colspan="2"><b>Fluxo Alternativo - Passo 3</b></td></tr>
    <tr><td colspan="2">Condição: Usuario seleciona o tipo de relatório errado.</td></tr>
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
    <tr><td>3.1 Usuário seleciona tipo errado de relatório</td><td></td></tr>
