@@ -27,7 +27,7 @@
 </table>
 
 <table>
-   <tr><td colspan="2"><b>Fluxo alternativo - Passo 4</b></td></tr>
+   <tr><td colspan="2"><b>Fluxo alternativo - Passo 7</b></td></tr>
    <tr><td colspan="2">Condição: Usuário cancela alteração de usuário.</td></tr>
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
    <tr><td>5.1 Usuário cancela o preenchimento dos dados.</td><td></td></tr>
