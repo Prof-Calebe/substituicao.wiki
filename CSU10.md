@@ -30,6 +30,6 @@
    <tr><td colspan="2"><b>Fluxo alternativo - Passo 7</b></td></tr>
    <tr><td colspan="2">Condição: Usuário cancela alteração de usuário.</td></tr>
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
-   <tr><td>5.1 Usuário cancela o preenchimento dos dados.</td><td></td></tr>
-   <tr><td></td><td>6.1 Sistema volta para o passo 1.</td></tr>
+   <tr><td>7.1 Usuário cancela o preenchimento dos dados.</td><td></td></tr>
+   <tr><td></td><td>8.1 Sistema volta para o passo 1.</td></tr>
 </table>
