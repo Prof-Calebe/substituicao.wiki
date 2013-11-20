@@ -27,7 +27,7 @@
    <tr><td colspan="2">Condição: Usuário seleciona o tipo de relatório errado.</td></tr>
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
    <tr><td></td><td>4.1 Sistema verifica os dados e identifica que esse usuário já foi cadastrado exibindo na tela que o usuário já existe.</td></tr>
-   <tr><td></td><td>4.1 Sistema volta para o passo 2</td></tr>
+   <tr><td></td><td>5.1 Sistema volta para o passo 2</td></tr>
 
 <table>
    <tr><td colspan="2"><b>Fluxo alternativo - Passo 2</b></td></tr>
