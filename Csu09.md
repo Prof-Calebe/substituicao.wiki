@@ -23,15 +23,15 @@
 </table>
 
 <table>
-   <tr><td colspan="2"><b>Fluxo exceção- Passo 3</b></td></tr>
-   <tr><td colspan="2">Condição: Usuario seleciona o tipo de relatório errado.</td></tr>
+   <tr><td colspan="2"><b>Fluxo exceção - Passo 3</b></td></tr>
+   <tr><td colspan="2">Condição: Usuário seleciona o tipo de relatório errado.</td></tr>
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
-   <tr><td></td><td>4.1 Sistema verifica os dados e identifica que esse usuário já foi cadastrado exebindo na tela que o usuário já existe.</td></tr>
+   <tr><td></td><td>4.1 Sistema verifica os dados e identifica que esse usuário já foi cadastrado exibindo na tela que o usuário já existe.</td></tr>
    <tr><td></td><td>4.1 Sistema volta para o passo 2</td></tr>
 
 <table>
-   <tr><td colspan="2"><b>Fluxo alternativo- Passo 2</b></td></tr>
-   <tr><td colspan="2">Condição: Usuario seleciona o tipo de relatório errado.</td></tr>
+   <tr><td colspan="2"><b>Fluxo alternativo - Passo 2</b></td></tr>
+   <tr><td colspan="2">Condição: Usuário cancela o cadastramento de usuário.</td></tr>
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
    <tr><td>3.2 Usuário cancela o cadastramento do usuário.</td><td></td></tr>
    <tr><td></td><td>4.2 Sistema volta para o passo 1.</td></tr>
