@@ -3,7 +3,7 @@
 <table>
    <tr><td><b>Identificador</b></td><td>CSU06</td></tr>
    <tr><td><b>Nome</b></td><td>Cancelar Ausência</td></tr>
-   <tr><td><b>Atores</b></td><td>Funcionário, Professor</td></tr>
+   <tr><td><b>Atores</b></td><td>Funcionário</td></tr>
    <tr><td><b>Sumário</b></td><td>Cancelamento da ausência do professor.</td></tr>
    <tr><td><b>Complexidade</b></td><td>Médio</td></tr>
    <tr><td><b>Regras de Negócio</b></td><td>RN03, RN06</td></tr>
