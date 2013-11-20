@@ -23,7 +23,7 @@
    <tr><td>5. Usuário altera os dados desejados.</td><td></td></tr>
    <tr><td></td><td>6. Sistema solicita a confirmação da alteração do usuário.</td></tr>
    <tr><td>7. Usuário confirma alteração.</td><td></td></tr>
-   <tr><td></td><td>8.0 Sistema salva as novas informações e atualiza base de dados.</td></tr>
+   <tr><td></td><td>8. Sistema salva as novas informações e atualiza base de dados.</td></tr>
 </table>
 
 <table>
