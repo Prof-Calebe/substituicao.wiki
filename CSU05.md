@@ -3,7 +3,7 @@
 <table>
    <tr><td><b>Identificador</b></td><td>CSU05</td></tr>
    <tr><td><b>Nome</b></td><td>Rejeitar Alocação</td></tr>
-   <tr><td><b>Atores</b></td><td>Funcionário</td></tr>
+   <tr><td><b>Atores</b></td><td>Professor</td></tr>
    <tr><td><b>Sumário</b></td><td>Um Professor rejeita a alocação montada por um Administrador e justifica a sua escolha.</td></tr>
    <tr><td><b>Complexidade</b></td><td>Médio</td></tr>
    <tr><td><b>Regras de Negócio</b></td><td>RN02, RN04, RN01</td></tr>
