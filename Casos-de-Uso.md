@@ -24,4 +24,4 @@ Um administrador pode gerenciar as notificações de ausência solicitando a alo
 * [CSU09 - Criação de Usuários] (https://github.com/Prof-Calebe/substituicao/wiki/CSU09)
 * [CSU10 - Criação de Edição] (https://github.com/Prof-Calebe/substituicao/wiki/CSU10)
 
-![](https://imageshack.com/i/nri1czp)
+![Diagrama de Caso de Uso](https://imageshack.com/i/nri1czp)
