@@ -3,7 +3,7 @@
 <table>
    <tr><td><b>Identificador</b></td><td>CSU01</td></tr>
    <tr><td><b>Nome</b></td><td>Notificar Ausência</td></tr>
-   <tr><td><b>Atores</b></td><td>Funcionário , Professor</td></tr>
+   <tr><td><b>Atores</b></td><td>Funcionário</td></tr>
    <tr><td><b>Sumário</b></td><td>Um funcionário notifica que um professor se ausentará. O ator também pode ser o próprio professor.</td></tr>
    <tr><td><b>Complexidade</b></td><td>Médio</td></tr>
    <tr><td><b>Regras de Negócio</b></td><td>TODO</td></tr>
