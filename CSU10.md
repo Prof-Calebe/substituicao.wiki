@@ -22,7 +22,7 @@
    <tr><td></td><td>4. Sistema Exibe os dados do usuário.</td></tr>
    <tr><td>5.0 Usuário preenche os dados a serem editados</td><td></td></tr>
    <tr><td></td><td>6.0 Sistema solicita a confirmação da alteração do usuário</td></tr>
-   <tr><td></td><td>7.0 Usuário confirma alteração</td></tr>
+   <tr><td>7.0 Usuário confirma alteração</td><td></td></tr>
    <tr><td></td><td>8.0 Sistema salva as novas informações e atualiza base de dados</td></tr>
 </table>
 
@@ -31,5 +31,5 @@
    <tr><td colspan="2">Condição: Usuário cancela alteração de usuário.</td></tr>
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
    <tr><td>5.1 Usuário cancela o preenchimento dos dados</td><td></td></tr>
-   <tr><td></td><td>5.1 Sistema volta para o passo 1</td></tr>
+   <tr><td></td><td>6.1 Sistema volta para o passo 1</td></tr>
 </table>
