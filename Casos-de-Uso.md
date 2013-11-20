@@ -19,3 +19,4 @@ Um administrador pode gerenciar as notificações de ausência solicitando a alo
 * [CSU04 - Eleger para Alocação](https://github.com/Prof-Calebe/substituicao/wiki/CSU04)
 * [CSU05 - Rejeitar Alocação] (https://github.com/Prof-Calebe/substituicao/wiki/CSU05)
 * [CSU06 - Cancelar Ausência] (https://github.com/Prof-Calebe/substituicao/wiki/CSU06)
+* [CSU08 - Emitir Relatórios] (https://github.com/Prof-Calebe/substituicao/wiki/CSU08)
