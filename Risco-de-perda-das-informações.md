@@ -2,7 +2,7 @@
 
 <table>
    <tr><td><b>Risco</b></td><td><b>Probabilidade</b></td><td><b>Impacto</b></td></tr>
-   <tr><td>Perda das Informações</td><td>Alta</td><td>Alto</td></tr>
+   <tr><td>Risco de Perda das Informações</td><td>Alta</td><td>Alto</td></tr>
 </table>
 
 ## Descrição do Risco
