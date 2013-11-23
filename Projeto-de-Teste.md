@@ -3,8 +3,8 @@
 ## Ambiente
 
 Todos os testes descritos neste projeto pressupõe como configuração incial de ambiente:
-* Sistema instalado. TODO: Detalhes de instalação
-* Banco de Dados instalado e configurado com estrutura básica necessárias para aplicação. TODO: Detalhes.
+* Sistema instalado ou execução de testes via JUnit.
+* Banco de Dados instalado e configurado com estrutura básica necessárias para aplicação isto é, banco de dados MySQL instalado. O setup de banco de dados é parte da camada DataMapper do sistema.
 * Banco de Dados deve possuir 5 usuários cadastrados previamente: Funcionário1 (perfil Funcionário), Professor1 (perfil Professor), Professor2 (perfil Professor), Professor3 (perfil Professor) e Administrador (perfil Administrador).
 * Deve ser cadastrado, para o usuário Professor1 uma grade de horários com aulas na 2a feira seguinte à realização dos testes das 18:30 às 23:10.
 * Deve ser cadastrado, para o usuário Professor2 uma grade de horários com aulas na 2a feira seguinte à realização dos testes das 18:30 às 20:00 e na 3a feira seguinte à realização dos testes das 18:30 às 23:10.
