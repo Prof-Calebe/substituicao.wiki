@@ -23,8 +23,6 @@ Por fim, os relatórios envolvem justamente os resultados das atividades de test
 
 ## Lista de Riscos Gerenciáveis
 
-# CSU01 - Notificar Ausência
-
 <table>
    <tr><td><b>Risco</b></td><td><b>Probabilidade</b></td><td><b>Impacto</b></td></tr>
    <tr><td>Risco 01 - Perda das Informações</td><td>Alta</td><td>Alto</td></tr>
