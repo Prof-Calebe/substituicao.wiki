@@ -7,7 +7,7 @@ Este documento descreve os riscos conhecidos do projeto Plano de Gerenciamento d
 
 ## Lista de Riscos Gerenciáveis
 A seguir, são apresentados os riscos identificados.
-* [Risco de Perda das Informações](https://github.com/Prof-Calebe/substituicao/wiki/RiscodePerdadasInformações)
+* [Risco de Perda das Informações](https://github.com/Prof-Calebe/substituicao/wiki/Risco de Perda das Informações)
 * [Risco de Lentidão na Aplicação](https://github.com/Prof-Calebe/substituicao/wiki/RiscodeLentidãonaAplicação)
 * [Risco de Corrompimento do arquivo de Backup](https://github.com/Prof-Calebe/substituicao/wiki/RiscodeCorrompimentodoarquivodeBackup)
 * [Risco de Indisponibilidade da Aplicação](https://github.com/Prof-Calebe/substituicao/wiki/RiscodeIndisponibilidadedaAplicação)
