@@ -5,7 +5,7 @@
 Este documento descreve os riscos conhecidos do projeto Plano de Gerenciamento de Risco, bem como o seu gerenciamento.
 
 
-## Lista de Riscos Gerenciáveis
+### Lista de Riscos Gerenciáveis
 A seguir, são apresentados os riscos identificados.
 * [Risco de Perda das Informações](https://github.com/Prof-Calebe/substituicao/wiki/Risco de Perda das Informações)
 * [Risco de Lentidão na Aplicação](https://github.com/Prof-Calebe/substituicao/wiki/Risco de Lentidão na Aplicação)
@@ -13,7 +13,7 @@ A seguir, são apresentados os riscos identificados.
 * [Risco de Indisponibilidade da Aplicação](https://github.com/Prof-Calebe/substituicao/wiki/Risco de Indisponibilidade da Aplicação)
 * [Risco de Não Treinamento](https://github.com/Prof-Calebe/substituicao/wiki/Risco de Não Treinamento)
 
-## Objetivo do Documento
+### Objetivo do Documento
 
 Os riscos levantados devem ser analisados sempre que as informações divergirem do esperado ou então apresentarem demora maior que o usual para a sua exibição. Ao passo que todos os riscos levantados possuem alto impacto, os riscos de maior probabilidade devem ser tratados prioritariamente, pois referem-se a problemas permanentes e muito sensíveis ao sistema como um todo, não sendo apenas falhas pontuais.
  
@@ -21,7 +21,7 @@ As revisões devem ser estabelecidas por meio de testes sobre os riscos elencado
  
 Por fim, os relatórios envolvem justamente os resultados das atividades de teste para que ações possam ser tomadas. É através do agrupamento das informações que problemas latentes envolvendo o modo de armazenamento de Backup ou então com a disponibilidade da aplicação podem ser identificados e medidas corretivas e preventivas podem ser tomadas.
 
-## Lista de Riscos Gerenciáveis
+### Lista de Riscos Gerenciáveis
 
 <table>
    <tr><td><b>Risco</b></td><td><b>Probabilidade</b></td><td><b>Impacto</b></td></tr>
@@ -32,7 +32,7 @@ Por fim, os relatórios envolvem justamente os resultados das atividades de test
    <tr><td>Risco 05 - Treinamento</td><td>Média</td><td>Alto</td></tr>
 </table>
 
-## Lista de Riscos Não Gerenciáveis
+### Lista de Riscos Não Gerenciáveis
 
 <table>
    <tr><td><b>Risco</b></td><td><b>Motivo</b></td></tr>
