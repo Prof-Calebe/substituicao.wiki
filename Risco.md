@@ -23,4 +23,24 @@ Por fim, os relatórios envolvem justamente os resultados das atividades de test
 
 ## Lista de Riscos Gerenciáveis
 
+# CSU01 - Notificar Ausência
+
+<table>
+   <tr><td><b>Risco</b></td><td><b>Probabilidade</b></td><td><b>Impacto</b></td></tr>
+   <tr><td>Risco 01 - Perda das Informações</td><td>Alta</td><td>Alto</td></tr>
+   <tr><td>Risco 02 - Lentidão na Aplicação</td><td>Alta</td><td>Alto</td></tr>
+   <tr><td>Risco 03 - Corrompimento do arquivo de Backup</td><td>Baixa</td><td>Alto</td></tr>
+   <tr><td>Risco 04 - Indisponibilidade da Aplicação</td><td>Média</td><td>Alto</td></tr>
+   <tr><td>Risco 05 - Treinamento</td><td>Média</td><td>Alto</td></tr>
+</table>
+
 ## Lista de Riscos Não Gerenciáveis
+
+<table>
+   <tr><td><b>Risco</b></td><td><b>Motivo</b></td></tr>
+   <tr><td>Risco 1 - Problemas de Energia</td><td>Devido a eventos inesperados, sistema ficara totalmente fora do ar.</td></tr>
+   <tr><td>Risco 2 - Notificação de ausência fora do tempo adequado por eventos temporais ou esquecimento da notificação</td><td>Não haverá tempo habil suficiente de repor uma aula via sistema, pois, deverá ter tempo suficiente de notificar o docente que irá repor a aula sistemicamente.
+Eventos temporais são classificados como: enchentes, protestos, tempestades, acidentes e etc.</td></tr>
+   <tr><td>Risco 3- Indisponibilidade de docentes participarem suprirem as aulas</td><td>Caracterizado como risco de docentes estarem indisponiveis de participarem ou suprirem aulas de outros professores devido a congressos inesperados, doenças ou licenças inesperadas</td></tr>
+   <tr><td>Risco 4 - Falta de comunicação</td><td>Professores que foram notificados via sistema e não alocaram ou elegeram outros professores para participarem das aulas.</td></tr>
+</table>
