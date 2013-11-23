@@ -1,8 +1,5 @@
 # Risco de Software
 
-### Objetivo do Documento
-
-Este documento descreve os riscos conhecidos do projeto Plano de Gerenciamento de Risco, bem como o seu gerenciamento.
 
 
 ### Lista de Riscos Gerenciáveis
