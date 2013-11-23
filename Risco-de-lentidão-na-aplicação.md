@@ -17,6 +17,6 @@ O impacto deste risco é a lentidão na utilização da aplicação e o não cum
 
 Monitorar o equipamento servidor da aplicação em relação à falhas de hardware, e acompanhar os indicadores de uso de processador e consumo de memória (como o uso do gerenciador de tarefas do windows) são formas de obter-se indicadores sobre esta falha.
 
-## Estratégia de Diminuição
+### Estratégia de Diminuição
 
 Manutenção preventiva do equipamento e monitoração dos avisos do equipamento (S.M.A.R.T. ou outros). Uso de máquinas com maior disponibilidade para uso de processamento e memória.
