@@ -19,7 +19,6 @@ CSU05
 *Navegar até a funcionalidade de "Notificações Pendentes".
 *Verificar a existência de 1 notificação pendente do Professor1.
 
-
 ### Entradas / Saídas
 * Entrada:  "Recusar Alocação".
 * Entrada: Palestra.
