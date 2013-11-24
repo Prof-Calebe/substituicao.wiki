@@ -86,7 +86,7 @@ Durante a execução de testes ocorrerá a fase de planejamento, onde serão lev
 Estimativa para o Planejamento:
 *  1 Semana
 Estimativa para a Execução:
- *  2 Semanas
+*  2 Semanas
 
 ##Responsabilidades
 
