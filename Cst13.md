@@ -1,4 +1,4 @@
-## CST013 : Rejeitar Alocação - Sem motivo
+## CST13 : Rejeitar Alocação - Sem motivo
 
 ### Caso de Uso Relacionado
 CSU05
