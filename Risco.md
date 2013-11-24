@@ -10,6 +10,9 @@ A seguir, são apresentados os riscos identificados.
 * [Risco de Corrompimento do arquivo de Backup](https://github.com/Prof-Calebe/substituicao/wiki/Risco de Corrompimento do arquivo de Backup)
 * [Risco de Indisponibilidade da Aplicação](https://github.com/Prof-Calebe/substituicao/wiki/Risco de Indisponibilidade da Aplicação)
 * [Risco de Não Treinamento](https://github.com/Prof-Calebe/substituicao/wiki/Risco de Não Treinamento)
+* [Risco de Declaração de Perídos) (https://github.com/Prof-Calebe/substituicao/wiki/Risco-de-Declara%C3%A7%C3%A3o-de-Per%C3%ADodos)
+* [Risco de Roteamento de Interface] (https://github.com/Prof-Calebe/substituicao/wiki/Risco-de-Roteamento-de-Interface)
+* [Risco de Persistência de Informações] (https://github.com/Prof-Calebe/substituicao/wiki/Risco-de-Persist%C3%AAncia-de-Informa%C3%A7%C3%B5es)
 
 ### Planejamento de Risco
 
@@ -22,12 +25,15 @@ Por fim, os relatórios envolvem justamente os resultados das atividades de test
 ### Lista de Riscos Gerenciáveis
 
 <table>
-   <tr><td><b>Risco</b></td><td><b>Probabilidade</b></td><td><b>Impacto</b></td></tr>
-   <tr><td>Risco 01 - Perda das Informações</td><td>Alta</td><td>Alto</td></tr>
-   <tr><td>Risco 02 - Lentidão na Aplicação</td><td>Alta</td><td>Alto</td></tr>
-   <tr><td>Risco 03 - Corrompimento do arquivo de Backup</td><td>Baixa</td><td>Alto</td></tr>
-   <tr><td>Risco 04 - Indisponibilidade da Aplicação</td><td>Média</td><td>Alto</td></tr>
-   <tr><td>Risco 05 - Treinamento</td><td>Média</td><td>Alto</td></tr>
+   <tr><td><b>Risco</b></td><td><b>Probabilidade</b></td><td><b>Impacto</b></td><td><b>Classificação</b></td></tr>
+   <tr><td>Risco 01 - Perda das Informações</td><td>Alta</td><td>Alto</td><td>Infraestrutura</td></tr>
+   <tr><td>Risco 02 - Lentidão na Aplicação</td><td>Alta</td><td>Alto</td><td>Infraestrutura / Software</td></tr>
+   <tr><td>Risco 03 - Declaração de Períodos</td><td>Alta</td><td>Alto</td><td>Software</td></tr>
+   <tr><td>Risco 04 - Corrompimento do arquivo de Backup</td><td>Baixa</td><td>Alto</td><td>Infraestrutura</td></tr>
+   <tr><td>Risco 05 - Indisponibilidade da Aplicação</td><td>Média</td><td>Alto</td><td>Infraestrutura</td></tr>
+   <tr><td>Risco 06 - Treinamento</td><td>Média</td><td>Alto</td><td>Equipe</td></tr>
+   <tr><td>Risco 07 - Persistência de Informações</td><td>Baixa</td><td>Alto</td><td>Software</td></tr>
+   <tr><td>Risco 08 - Roteamento de Interface</td><td>Baixa</td><td>Médio</td><td>Software</td></tr>
 </table>
 
 ### Lista de Riscos Não Gerenciáveis
