@@ -1,5 +1,4 @@
-
-## CST018 : : Emitir Relatório - Comfirma
+## CST019: Emitir Relatório - Comfirma
 
 ### Caso de Uso Relacionado
 CSU08
