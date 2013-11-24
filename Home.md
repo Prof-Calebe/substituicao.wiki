@@ -4,4 +4,4 @@ Sistema de declaração de ausências e substituição de professores.
 
 [Risco de Software](https://github.com/Prof-Calebe/substituicao/wiki/Risco)
 
-[Testes de Software] (https://github.com/Prof-Calebe/substituicao/wiki/_new?wiki[name]=Testes%20de%20Software)
+[Testes de Software] (https://github.com/Prof-Calebe/substituicao/wiki/Testes-de-Software)
