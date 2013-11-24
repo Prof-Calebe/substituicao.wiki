@@ -1,4 +1,4 @@
-## CST015 : Cancelar Ausência - Cancela
+## CST15 : Cancelar Ausência - Cancela
 
 ### Caso de Uso Relacionado
 CSU06
