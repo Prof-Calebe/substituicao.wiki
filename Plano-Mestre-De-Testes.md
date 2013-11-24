@@ -74,8 +74,8 @@ Testes serão suspensos caso haja algum tipo de defeito bloqueante que impeça o
 
 ##Entregáveis
 
-*Relatórios semanais com o progresso dos testes, e suas respectivas validações.
-*Documento de certificação do sistema, apresentando a cobertura dos requisitos, os testes que foram aprovados, defeitos identificados e suas respectivas correções.
+* Relatórios semanais com o progresso dos testes, e suas respectivas validações.
+* Documento de certificação do sistema, apresentando a cobertura dos requisitos, os testes que foram aprovados, defeitos identificados e suas respectivas correções.
 
 ##Atividades
 
