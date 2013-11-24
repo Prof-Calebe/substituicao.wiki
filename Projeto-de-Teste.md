@@ -11,18 +11,18 @@ Durante a execução de testes da aplicação ProSub, serão testados de forma a
 O software HP Quality Center será a principal ferramenta utilizada, onde serão providos relatórios das atividades de testes contendo o progresso e defeitos.
  
 A fase de testes disponibilizará como documentos entregáveis ao cliente:
-    * Plano mestre de testes;
-    * Relatórios de defeitos identificados no Teste de Sistema;
-    * Relatórios de correções referentes aos defeitos encontrados;
-    * Relatórios de cobertura de testes referente aos requisitos encontrados
+* Plano mestre de testes;
+* Relatórios de defeitos identificados no Teste de Sistema;
+* Relatórios de correções referentes aos defeitos encontrados;
+* Relatórios de cobertura de testes referente aos requisitos encontrados
 
 ##Itens de Teste
 
 A listagem abaixo identifica os itens de software, de hardware e elementos de suporte do produto que foram identificados como objetivos dos testes. Esta lista representa os itens que serão testados.
 Para o correto desenvolvimento dos testes do sistema deverá ser utilizado  um ambiente de teste composto por um computador com, no mínimo, as seguintes especificações:
-    * Hardware de no mínimo 2 Gb de RAM, processador Core 2 Duo 2.2 Ghz, simulando o ambiente de trabalho da UPM.
-    * Sistemas Operacionais Windows XP, Windows Vista, Windows 7 e Windows 8, visando seguir as especificações de requisitos não funcionais.
-    * O sistema operacional deve ter instalado  Java 6 ou superior.
+* Hardware de no mínimo 2 Gb de RAM, processador Core 2 Duo 2.2 Ghz, simulando o ambiente de trabalho da UPM.
+* Sistemas Operacionais Windows XP, Windows Vista, Windows 7 e Windows 8, visando seguir as especificações de requisitos não funcionais.
+* O sistema operacional deve ter instalado  Java 6 ou superior.
 
 ##Itens a serem testados
 
@@ -60,11 +60,11 @@ Para o correto desenvolvimento dos testes do sistema deverá ser utilizado  um a
 Para o desenvolvimento dos testes será seguida uma estratégia genérica de desenvolvimento dos casos de teste.
  
 A prioridade seguirá as etapas descritas abaixo:
-    * Desenvolvimento do plano de teste para cada requisito funcional e não funcional citado no Item 3;
-    * Inclusão dos casos de testes na ferramenta de testes HP Quality Center;
-    * Execução de testes manuais, utilizando o plano de testes anteriormente criado para cada requisito;
-    * Caso seja encontrado algum defeito, este será cadastrado na ferramenta HP Quality Center, e ele será corrigido;
-    * O caso de teste será dado como reprovado até a resolução do defeito.
+* Desenvolvimento do plano de teste para cada requisito funcional e não funcional citado no Item 3;
+* Inclusão dos casos de testes na ferramenta de testes HP Quality Center;
+* Execução de testes manuais, utilizando o plano de testes anteriormente criado para cada requisito;
+* Caso seja encontrado algum defeito, este será cadastrado na ferramenta HP Quality Center, e ele será corrigido;
+* O caso de teste será dado como reprovado até a resolução do defeito.
  
 Esta estratégia de teste será aplicada a todos os requisitos testados.
 
@@ -84,9 +84,9 @@ Testes serão suspensos caso haja algum tipo de defeito bloqueante que impeça o
 Durante a execução de testes ocorrerá a fase de planejamento, onde serão levantados todos os casos de testes que serão responsáveis por validar cada requisito funcional e não funcional citado no Item 3. Após esta etapa, a execução de testes será efetuada baseando-se no planos de testes.
  
 Estimativa para o Planejamento:
-    *  1 Semana
+*  1 Semana
 Estimativa para a Execução:
-    *  2 Semanas
+ *  2 Semanas
 
 ##Responsabilidades
 
