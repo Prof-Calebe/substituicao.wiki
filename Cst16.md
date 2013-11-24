@@ -1,4 +1,4 @@
-## CST016 : Cancelar Aulas - Confirma
+## CST16 : Cancelar Aulas - Confirma
 
 ### Caso de Uso Relacionado
 CSU07
