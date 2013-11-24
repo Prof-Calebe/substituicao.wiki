@@ -1,4 +1,4 @@
-## CST018 : : Emitir Relatório - Comfirma
+## CST018 : : Emitir Relatório - Confirma
 
 ### Caso de Uso Relacionado
 CSU08
@@ -11,7 +11,7 @@ CSU08
 * Navegar até a funcionalidade de "Emitir Relatórios".
 * Verificar os relatórios que podem ser emitidos.
 * Selecionar um relatório.
-* Verificar se o relatorio foi emitido.
+* Verificar se o relatório foi emitido.
 
 ### Entradas / Saídas
 * Entrada: "Emitir Relatório".
