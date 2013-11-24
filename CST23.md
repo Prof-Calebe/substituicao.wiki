@@ -1,4 +1,4 @@
-## CST24 : Edição de Usuário - Cancela
+## CST23 : Edição de Usuário - Confirma
 
 ### Caso de Uso Relacionado
 CSU10
