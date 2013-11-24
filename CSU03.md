@@ -6,7 +6,7 @@
    <tr><td><b>Atores</b></td><td>Administrador</td></tr>
    <tr><td><b>Sumário</b></td><td>Um Administrador visualiza uma Notificação de Ausência que ele já escalou um professor e efetua a troca do professor que efetuará a substituição.</td></tr>
    <tr><td><b>Complexidade</b></td><td>Médio</td></tr>
-   <tr><td><b>Regras de Negócio</b></td><td>TODO</td></tr>
+   <tr><td><b>Regras de Negócio</b></td><td></td></tr>
    <tr><td><b>Pré-Condições</b></td><td>O ator deve estar autenticado no sistema e deve haver pelo menos uma notificação de ausência "Pendente Confirmação".</td></tr>
    <tr><td><b>Pós-Condições</b></td><td>O professor substituto da notificação de ausência é atualizado no sistema.</td></tr>
    <tr><td><b>Pontos de Inclusão</b></td><td></td></tr>
