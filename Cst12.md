@@ -8,16 +8,16 @@ CSU05
  *Deve ser alocado o Professor2 para cobrir a ausência do Professor1.
 
 ### Procedimentos
- *Efetuar login no sistema com o usuário "Professor2".
- *Navegar até a funcionalidade de "Notificações Pendentes".
- *Verificar a existência de 1 alocação não confirmada do Professor1.
- *Selecionar a alocação existente.
- *O Professor2 escreve a justificativa.
- *Clicar em "Recusar Alocação".
- *Verificar a existência de 0 notificações pendentes para o Professor2.
- *Alterar login no sistema para "Administrador".
- *Navegar até a funcionalidade de "Notificações Pendentes".
- *Verificar a existência de 1 notificação pendente do Professor1.
+*Efetuar login no sistema com o usuário "Professor2".
+*Navegar até a funcionalidade de "Notificações Pendentes".
+*Verificar a existência de 1 alocação não confirmada do Professor1.
+*Selecionar a alocação existente.
+*O Professor2 escreve a justificativa.
+*Clicar em "Recusar Alocação".
+*Verificar a existência de 0 notificações pendentes para o Professor2.
+*Alterar login no sistema para "Administrador".
+*Navegar até a funcionalidade de "Notificações Pendentes".
+*Verificar a existência de 1 notificação pendente do Professor1.
 
 ### Entradas / Saídas
 * Entrada:  "Recusar Alocação".
