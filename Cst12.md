@@ -4,7 +4,7 @@
 CSU05
 
 ### Ambiente
-* Deve ser cadastrada uma ausência para o Professor1 na 2a Feira no horário das 20:00 às 23:00.###
+* Deve ser cadastrada uma ausência para o Professor1 na 2a Feira no horário das 20:00 às 23:00.
 * Deve ser alocado o Professor2 para cobrir a ausência do Professor1.
 
 ### Procedimentos
