@@ -1,4 +1,4 @@
-## CST19: Emitir Relatório - Comfirma
+## CST19: Emitir Relatório - Confirma
 
 ### Caso de Uso Relacionado
 CSU08
