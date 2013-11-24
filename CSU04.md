@@ -6,7 +6,7 @@
    <tr><td><b>Atores</b></td><td>Professor</td></tr>
    <tr><td><b>Sumário</b></td><td>Um professor se elege para suprir uma ausência.</td></tr>
    <tr><td><b>Complexidade</b></td><td>Médio</td></tr>
-   <tr><td><b>Regras de Negócio</b></td><td>TODO</td></tr>
+   <tr><td><b>Regras de Negócio</b></td><td></td></tr>
    <tr><td><b>Pré-Condições</b></td><td>O ator deve estar autenticado no sistema e deve haver pelo menos uma alocação pendente para a qual o ator foi indicado para substituição.</td></tr>
    <tr><td><b>Pós-Condições</b></td><td>Sistema atualiza alocação para "Alocação Confirmada".</td></tr>
    <tr><td><b>Pontos de Inclusão</b></td><td></td></tr>
