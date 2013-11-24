@@ -16,6 +16,17 @@ A fase de testes disponibilizará como documentos entregáveis ao cliente:
 * Relatórios de correções referentes aos defeitos encontrados;
 * Relatórios de cobertura de testes referente aos requisitos encontrados
 
+
+##Estratégia de Teste
+
+* Testes de Unidade serão desenvolvidos em conjunto com o sistema em uma abordagem test-first utilizando técnicas de Test Driven Development (TDD).
+* Serão utilizados testes desenvolvidos em JUnit para todos os testes unitários.
+* Testes unitários serão realizados nas camadas de Domínio e Serviços da aplicação.
+* Poderão ser utilizados Mocks para simplificação e desacoplamento de testes dentro de uma mesma camada (i.e. porções da camada de domínio poderão ser "mockadas" em outros testes de domínio). Em testes de camadas superiores (e.g. Serviços) as camadas inferiores (e.g. Domínio) serão utilizados sempre concretas.
+* Todos os testes envolvendo interface gráfica serão substituídos por testes de casos de uso que serão desenvolvidos utilizando JUnit (sem técnicas TDD) disparando contra a camada de serviços do sistema.
+* O critério imediato de aceite de um commit é ter todos os testes unitários passando.
+* Deve-se obter 95% de statement-coverage nas camadas de domínio e serviços com esta estratégia de testes. Uma exceção na camada de serviços pode ser tolerada no caso de statements não cobertos por dificuldades de executar testes com falhas sistemáticas em banco de dados.
+
 ##Itens de Teste
 
 A listagem abaixo identifica os itens de software, de hardware e elementos de suporte do produto que foram identificados como objetivos dos testes. Esta lista representa os itens que serão testados.
@@ -54,17 +65,6 @@ Para o correto desenvolvimento dos testes do sistema deverá ser utilizado  um a
 <tr><td>Usabilidade</td><td>Baixa</td><td>Verificar se todas as telas seguem o mesmo padrão de posicionamento de menus, botões, textos e listas, e padrão de cores. Garantir que todos os textos estejam corretos ortograficamente.</td></tr>
 <tr><td>Sistemas operacionais suportados</td><td>Alta</td><td>Garantir que o sistema opere nos sistemas operacionais Windows XP, Windows 7, Windows Vista e Windows 8.</td></tr>
 </table>
-
-
-##Estratégia de Teste
-
-* Testes de Unidade serão desenvolvidos em conjunto com o sistema em uma abordagem test-first utilizando técnicas de Test Driven Development (TDD).
-* Serão utilizados testes desenvolvidos em JUnit para todos os testes unitários.
-* Testes unitários serão realizados nas camadas de Domínio e Serviços da aplicação.
-* Poderão ser utilizados Mocks para simplificação e desacoplamento de testes dentro de uma mesma camada (i.e. porções da camada de domínio poderão ser "mockadas" em outros testes de domínio). Em testes de camadas superiores (e.g. Serviços) as camadas inferiores (e.g. Domínio) serão utilizados sempre concretas.
-* Todos os testes envolvendo interface gráfica serão substituídos por testes de casos de uso que serão desenvolvidos utilizando JUnit (sem técnicas TDD) disparando contra a camada de serviços do sistema.
-* O critério imediato de aceite de um commit é ter todos os testes unitários passando.
-* Deve-se obter 95% de statement-coverage nas camadas de domínio e serviços com esta estratégia de testes. Uma exceção na camada de serviços pode ser tolerada no caso de statements não cobertos por dificuldades de executar testes com falhas sistemáticas em banco de dados.
 
 ##Critérios de Suspensão e Reinício
 
