@@ -27,7 +27,7 @@
    <tr><td colspan="2">Condição: Usuario seleciona o tipo de relatório errado.</td></tr>
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
    <tr><td>3.1 Usuário seleciona tipo errado de relatório</td><td></td></tr>
-   <tr><td></td><td>4.  Sistema exibe o relatório.</td></tr>
-   <tr><td>5. Usuário clilca no botão voltar.</td><td></td></tr>
-   <tr><td></td><td>6. Sistema volta para o passo 3</td></tr>
+   <tr><td></td><td>3.2  Sistema exibe o relatório.</td></tr>
+   <tr><td>3.3 Usuário clilca no botão voltar.</td><td></td></tr>
+   <tr><td></td><td>3.4 Sistema volta para o passo 3</td></tr>
 </table>
