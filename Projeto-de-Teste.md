@@ -35,7 +35,7 @@ Para o correto desenvolvimento dos testes do sistema deverá ser utilizado  um a
 <tr><td>Ausência de professor</td><td>Média</td><td>Validar se não é permitido registro de ausência do professor fora do período de aula.</td></tr>
 <tr><td>Indicação de professor para suprir ausência</td><td>Média</td><td>Garantir que o sistema permite que o professor que cadastrar a ausência possa indicar professores para lhe substituir. Validar se os professores indicados conseguem visualizar as ausências para as quais foram indicados.</td></tr>
 <tr><td>Cancelamento de ausência</td><td>Média</td><td>Validar se o sistema torna possível o cancelamento de uma ausência cadastrada.</td></tr>
-<tr><td>Cadastro de Grades de aulas</td><td>Alta</td><td><Validar se o cadastro de grades das aulas aparece na criação ou edição de usuário somente nos casos de perfil de professor./td></tr>
+<tr><td>Cadastro de Grades de aulas</td><td>Alta</td><td>Validar se o cadastro de grades das aulas aparece na criação ou edição de usuário somente nos casos de perfil de professor.</td></tr>
 <tr><td>Validar relatórios</td><td>Alta</td><td>Validar se os relatórios estão de acordo com o padrão estabelecido pela UPM, e se seus valores estão coerentes.</td></tr>
 <tr><td>Validar gerência de usuários</td><td>Alta</td><td>Verificar se os usuários podem ser criados, e se o perfil pode ser escolhido. Validar se o usuário pode ser alterado.</td></tr>
 <tr><td>Realocação de professor para suprir ausência</td><td>Média</td><td>Verificar se é possível trocar o professor </td></tr>
