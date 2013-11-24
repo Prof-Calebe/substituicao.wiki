@@ -94,12 +94,12 @@ Estimativa para a Execução:
 <tr><td>Papel</td><td>Responsabilidade</td><td>Lista de atividades</td></tr>
 <tr><td>Tester Sênior</td><td>Desenvolver o Plano de testes;
 Gerenciamento de Defeitos;
-Gerenciamento de Correções</td><td>Criar Plano de teste
-Validar Defeitos
-Gerenciar defeitos abertos
+Gerenciamento de Correções</td><td>Criar Plano de teste;
+Validar Defeitos;
+Gerenciar defeitos abertos;
 Gerenciar Correções associadas aos defeitos</td></tr>
 <tr><td>Tester</td><td>Executar os casos de testes</td><td>Execução de testes</td></tr>
-<tr><td>Desenvolvedor</td><td>Desenvolver correções</td><td>Desenvolvimentos de correções.
+<tr><td>Desenvolvedor</td><td>Desenvolver correções</td><td>Desenvolvimentos de correções;
 Aceitação de defeitos</td></tr>
 </table>
 
