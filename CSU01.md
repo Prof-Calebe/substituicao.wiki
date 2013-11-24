@@ -6,7 +6,7 @@
    <tr><td><b>Atores</b></td><td>Funcionário</td></tr>
    <tr><td><b>Sumário</b></td><td>Um funcionário notifica que um professor se ausentará. O ator também pode ser o próprio professor.</td></tr>
    <tr><td><b>Complexidade</b></td><td>Médio</td></tr>
-   <tr><td><b>Regras de Negócio</b></td><td>TODO</td></tr>
+   <tr><td><b>Regras de Negócio</b></td><td></td></tr>
    <tr><td><b>Pré-Condições</b></td><td>O ator deve estar autenticado no sistema</td></tr>
    <tr><td><b>Pós-Condições</b></td><td>Uma nova notificação de ausência é cadastrada no sistema.</td></tr>
    <tr><td><b>Pontos de Inclusão</b></td><td></td></tr>
