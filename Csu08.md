@@ -19,8 +19,7 @@
    <tr><td>1. Usuário abre a página que mostra os tipos de relatórios cadastrados.</td><td></td></tr>
    <tr><td></td><td>2. Sistema exibe a lista de relatórios cadastrados.</td></tr>
    <tr><td>3. Usuário seleciona relatório desejado.</td><td></td></tr>
-   <tr><td></td><td>4. Sistema mostra confirmação do relatório selecionado.</td></tr>
-   <tr><td></td><td>5. Sistema exibe o relatório selecionado.</td></tr>
+   <tr><td></td><td>4. Sistema exibe o relatório selecionado.</td></tr>
 </table>
 
 <table>
