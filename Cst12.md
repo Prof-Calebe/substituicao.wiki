@@ -1,4 +1,4 @@
-## CST01 : Rejeitar Alocação - Confirmar
+## CST012 : Rejeitar Alocação - Confirmar
 
 ### Caso de Uso Relacionado
 CSU05
