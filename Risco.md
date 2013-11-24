@@ -10,7 +10,7 @@ A seguir, são apresentados os riscos identificados.
 * [Risco de Corrompimento do arquivo de Backup](https://github.com/Prof-Calebe/substituicao/wiki/Risco de Corrompimento do arquivo de Backup)
 * [Risco de Indisponibilidade da Aplicação](https://github.com/Prof-Calebe/substituicao/wiki/Risco de Indisponibilidade da Aplicação)
 * [Risco de Não Treinamento](https://github.com/Prof-Calebe/substituicao/wiki/Risco de Não Treinamento)
-* [Risco de Declaração de Perídos) (https://github.com/Prof-Calebe/substituicao/wiki/Risco-de-Declara%C3%A7%C3%A3o-de-Per%C3%ADodos)
+* [Risco de Declaração de Perídos] (https://github.com/Prof-Calebe/substituicao/wiki/Risco-de-Declara%C3%A7%C3%A3o-de-Per%C3%ADodos)
 * [Risco de Roteamento de Interface] (https://github.com/Prof-Calebe/substituicao/wiki/Risco-de-Roteamento-de-Interface)
 * [Risco de Persistência de Informações] (https://github.com/Prof-Calebe/substituicao/wiki/Risco-de-Persist%C3%AAncia-de-Informa%C3%A7%C3%B5es)
 
