@@ -1,4 +1,4 @@
-<TODO> Inserir descrição geral do sistema.
+Sistema de declaração de ausências e substituição de professores.
 
 [Requisitos de Software](https://github.com/Prof-Calebe/substituicao/wiki/Requisitos)
 
