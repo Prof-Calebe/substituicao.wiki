@@ -53,9 +53,9 @@ Para o correto desenvolvimento dos testes do sistema deverá ser utilizado  um a
 <tr><td>Segurança de senhas</td><td>Alta</td><td>Garantir que o sistema esteja criptografando as senhas. Validar se é possível a troca de senhas, e se o sistema reconhece essa alteração.</td></tr>
 <tr><td>Tempo de resposta de requisições para a aplicação</td><td>Média</td><td>Validar se o tempo de resposta da aplicação para quaisquer tipos de requisições não ultrapassa 5 segundos.</td></tr>
 <tr><td>Integridade de backups</td><td>Baixa</td><td>Ao agendar backups para os dados da aplicação, garantir que os arquivos  serão salvos corretamente, e não estarão corrompidos em razão da má configuração e execução por parte da aplicação.</td></tr>
+</table>
 
 ##Itens não Testados
-</table>
 <table>
 <tr><td>Item</td><td>Prioridade</td><td>Motivo</td></tr>
 <tr><td>Sistemas operacionais não suportados</td><td>Média</td><td>Não serão efetuados testes em sistemas operacionais inferiores ao Windows XP devido à probabilidade de o softare ser usado em outros sistemas operacionais ser baixa.</td></tr>
