@@ -1,4 +1,4 @@
-## CST014 : Cancelar Ausência - Confirma
+## CST14 : Cancelar Ausência - Confirma
 
 ### Caso de Uso Relacionado
 CSU06
