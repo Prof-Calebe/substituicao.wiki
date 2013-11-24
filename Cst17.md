@@ -1,4 +1,4 @@
-## CST017 : Cancelar Aulas - Cancela
+## CST17 : Cancelar Aulas - Cancela
 
 ### Caso de Uso Relacionado
 CSU07
