@@ -1,6 +1,6 @@
 ## Ambiente
 
-Todos os testes descritos neste projeto pressupõe como configuração incial de ambiente:
+Todos os testes descritos neste projeto pressupõem como configuração incial de ambiente:
 * Sistema instalado ou execução de testes via JUnit.
 * Banco de Dados instalado e configurado com estrutura básica necessárias para aplicação isto é, banco de dados MySQL instalado. O setup de banco de dados é parte da camada DataMapper do sistema.
 * Banco de Dados deve possuir 5 usuários cadastrados previamente: Funcionário1 (perfil Funcionário), Professor1 (perfil Professor), Professor2 (perfil Professor), Professor3 (perfil Professor) e Administrador (perfil Administrador).
