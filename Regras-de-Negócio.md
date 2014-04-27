@@ -40,4 +40,4 @@ Deve ser possível realocar o professor disponível que substituiria o professor
 É possível o professor que irá se ausentar, indicar professores para substituí-lo. O possível professor substituto deverá estar dentro dos requisitos para ministrar a aula.
 
 ## RN12 - Notificar que o Professor Foi Alocado
-O professor deve ser notificado que ele foi alocado, via e-mail.
+O professor deve ser notificado que ele foi alocado, via e-mail . O mesmo deve confirmar seu recebimento e confirma sua presença no máximo, com 3 horas de antecedência do horário da aula.
