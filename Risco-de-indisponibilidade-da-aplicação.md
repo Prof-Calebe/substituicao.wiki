@@ -14,7 +14,7 @@ O sistema poderá ficar totalmente ou parcialmente fora do ar e imposibilitar a 
 
 ### Indicadores
 
-Não existem indicadores para este Risco.
+Ter um plano de contingência para ser possível a substituição do professor. O processo de substituição deverá ser feita de forma manual, através de formulários que contém os mesmo campos e informações do sistema, assim quando o sistema voltar a ficar disponível, será possível fazer o processo de substituição com os dados do formulário, e assim ter salvo no histórico.
 
 ### Estratégia de Diminuição
 
