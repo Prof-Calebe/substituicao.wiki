@@ -18,7 +18,7 @@
    <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
    <tr><td>1. Usuário clica no botão “criar novo usuário”</td><td></td></tr>
    <tr><td></td><td>2. Sistema exibe formulário de preenchimento de dados</td></tr>
-   <tr><td>3. Usuário preenche os relatório.</td><td></td></tr>
+   <tr><td>3. Usuário preenche o formulário.</td><td></td></tr>
    <tr><td></td><td>4. Sistema verifica os dados e exibe a mensagem ”Usuário cadastrado com sucesso””</td></tr>
 </table>
 
