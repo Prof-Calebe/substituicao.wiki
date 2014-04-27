@@ -42,5 +42,3 @@ Deve ser possível realocar o professor disponível que substituiria o professor
 ## RN12 - Notificar que o Professor Foi Alocado
 O professor deve ser notificado que ele foi alocado, via e-mail . O mesmo deve confirmar seu recebimento e confirma sua presença no máximo, com 3 horas de antecedência do horário da aula.
 
-## RN13 - Substituição de Professor de forma manual.
-Caso o sistema fique temporariamente fora de serviço, o processo de substituição deve ser feita de forma manual. Para isso para terá um formulário com todos os campos e requisitos semelhante ao do sistema, para que depois o usuário com perfil, faça o processo no sistema, para poder ter a substituição no histórico do sistema.
