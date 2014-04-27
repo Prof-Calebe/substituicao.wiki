@@ -25,12 +25,3 @@
    <tr><td></td><td>7. Grade de professores é atualizado.</td></tr>
 </table>
 
-<table>
-   <tr><td colspan="2"><b>Fluxo Alternativo- Passo 3 - Passo 5</b></td></tr>
-   <tr><td colspan="2">Condição: Ator seleciona aula de professor errado</td></tr>
-   <tr><td><b>Usuário</b></td><td><b>Sistema</b></td></tr>
-   <tr><td>3.1 Ator seleciona aula de professor errado</td><td></td></tr>
-   <tr><td></td><td>4.1  Sistema confirma se deseja realmente cancelar as aulas</td></tr>
-   <tr><td>5.1 Professor cancela confirmação</td><td></td></tr>
-   <tr><td></td><td>6.1 Retorna ao passo 3.</td></tr>
-</table>
