@@ -37,7 +37,7 @@ Apenas Funcionários da FCI com perfil de Administrador poderão cadastrar ou ed
 Deve ser possível realocar o professor disponível que substituiria o professor ausente.
 
 ## RN11 - Indicação de Professores para Alocação
-É possível o professor que irá se ausentar, indicar professores para substituí-lo. O possível professor substituto deverá estar dentro dos requisitos para ministrar a aula.
+É possível o professor que irá se ausentar, indicar professores para substituí-lo. O possível professor substituto deverá estar dentro dos requisitos para ministrar a aula. (Essa regra de negócio pode ser retirada??, pois essa regra de negócio não tem sentido, pois o sistema exibe uma lista de possíveis professores substitutos.)
 
 ## RN12 - Notificar que o Professor Foi Alocado
 O professor deve ser notificado que ele foi alocado, via e-mail . O mesmo deve confirmar seu recebimento e confirma sua presença no máximo, com 3 horas de antecedência do horário da aula.
