@@ -20,7 +20,7 @@
    <tr><td></td><td>2. Sistema exibe formulário de nova notificação de ausência.</td></tr>
    <tr><td>3. Ator seleciona o professor ausente.</td><td></td></tr>
    <tr><td></td><td>4. Sistema popula grade do professor.</td></tr>
-   <tr><td>5. Ator informa período(s) de ausência, o motivo e professores indicados para substituição.</td><td></td></tr>
+   <tr><td>5. Ator informa período(s) de ausência, e o motivo.</td><td></td></tr>
    <tr><td>6. Ator clica em "confirmar".</td><td></td></tr>
    <tr><td></td><td>7. Sistema grava nova notificação de ausência com status "Aguardando Alocação"</td></tr>
 </table>
