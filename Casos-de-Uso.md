@@ -3,7 +3,7 @@
 ## Descrição dos Atores
 
 ### Funcionário
-Qualquer funcionário da FCI pode se enquadrar nesta categoria. É capaz de notificar ausências de professores.
+Qualquer funcionário da FCI pode se enquadrar nesta categoria, desde que atenda os requisitos para atender o processo de substituição de professores. É capaz de notificar ausências de professores.
 
 ### Professor
 É uma especialização de um Funcionário. Além das capacidades do funcionário, no âmbito do sistema, é capaz de aceitar ou rejeitar (e justificar, no último caso) pedidos de alocação.
