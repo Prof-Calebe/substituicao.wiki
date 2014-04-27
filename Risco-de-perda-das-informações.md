@@ -20,4 +20,4 @@ Monitorar o equipamento servidor da aplicação em relação à falhas de hardwa
 ### Estratégia de Diminuição
 
 Manutenção preventiva do equipamento e monitoração dos avisos do equipamento (S.M.A.R.T. ou outros).
- - Ter um banco slave que fosse um back up do banco original, contendo as informações seguras para um possível acidente
+ - Ter um banco slave que fasse um back up do banco original, contendo as informações seguras para um possível acidente. Definir de acordo com a empresa, de quanto em quanto tempo o back up deve ser efetuado.
