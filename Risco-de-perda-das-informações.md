@@ -7,7 +7,7 @@
 
 ### Descrição do Risco
 
-Uma vez que o software será instalado em uma máquina e esta alocará o Banco de Dados da aplicação, no caso de uma falha que cause perda dos dados deste equipamento, todas as informações do sistema podem ser perdid
+Uma vez que o software será instalado em uma máquina e esta alocará o Banco de Dados da aplicação, no caso de uma falha que cause perda dos dados deste equipamento, todas as informações do sistema podem ser perdidas
 
 ### Descrição do Impacto
 
