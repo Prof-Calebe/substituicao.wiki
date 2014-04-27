@@ -3,7 +3,7 @@
 <table>
    <tr><td><b>Identificador</b></td><td>CSU04</td></tr>
    <tr><td><b>Nome</b></td><td>Eleger para Alocação</td></tr>
-   <tr><td><b>Atores</b></td><td>Professor</td></tr>
+   <tr><td><b>Atores</b></td><td>Professor e Administrador</td></tr>
    <tr><td><b>Sumário</b></td><td>Um professor se elege para suprir uma ausência.</td></tr>
    <tr><td><b>Complexidade</b></td><td>Médio</td></tr>
    <tr><td><b>Regras de Negócio</b></td><td></td></tr>
