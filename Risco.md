@@ -28,12 +28,12 @@ Por fim, os relatórios envolvem justamente os resultados das atividades de test
    <tr><td><b>Risco</b></td><td><b>Probabilidade</b></td><td><b>Impacto</b></td><td><b>Classificação</b></td></tr>
    <tr><td>Risco 01 - Perda das Informações</td><td>Alta</td><td>Alto</td><td>Infraestrutura</td></tr>
    <tr><td>Risco 02 - Lentidão na Aplicação</td><td>Alta</td><td>Alto</td><td>Infraestrutura / Software</td></tr>
-   <tr><td>Risco 03 - Declaração de Períodos</td><td>Alta</td><td>Alto</td><td>Software</td></tr>
-   <tr><td>Risco 04 - Corrompimento do arquivo de Backup</td><td>Baixa</td><td>Alto</td><td>Infraestrutura</td></tr>
-   <tr><td>Risco 05 - Indisponibilidade da Aplicação</td><td>Média</td><td>Alto</td><td>Infraestrutura</td></tr>
-   <tr><td>Risco 06 - Treinamento</td><td>Média</td><td>Alto</td><td>Equipe</td></tr>
-   <tr><td>Risco 07 - Persistência de Informações</td><td>Baixa</td><td>Alto</td><td>Software</td></tr>
-   <tr><td>Risco 08 - Roteamento de Interface</td><td>Baixa</td><td>Médio</td><td>Software</td></tr>
+   <tr><td>Risco 03 - Corrompimento do arquivo de Backup</td><td>Baixa</td><td>Alto</td><td>Infraestrutura</td></tr>
+   <tr><td>Risco 04 - Indisponibilidade da Aplicação</td><td>Média</td><td>Alto</td><td>Infraestrutura</td></tr>
+   <tr><td>Risco 05 - Treinamento</td><td>Média</td><td>Alto</td><td>Equipe</td></tr>
+   <tr><td>Risco 06 - Declaração de Períodos</td><td>Alta</td><td>Alto</td><td>Software</td></tr>
+   <tr><td>Risco 07 - Roteamento de Interface</td><td>Baixa</td><td>Médio</td><td>Software</td></tr>
+   <tr><td>Risco 08 - Persistência de Informações</td><td>Baixa</td><td>Alto</td><td>Software</td></tr>
 </table>
 
 ### Lista de Riscos Não Gerenciáveis
