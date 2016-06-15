@@ -2,7 +2,7 @@
 
 <table>
    <tr><td><b>Identificador</b></td><td>CSU10</td></tr>
-   <tr><td><b>Nome</b></td><td>Edição de Usuário</td></tr>
+   <tr><td><b>Nome</b></td><td>Editar Usuário</td></tr>
    <tr><td><b>Atores</b></td><td>Administrador</td></tr>
    <tr><td><b>Sumário</b></td><td>Alteração no cadastro de usuário de sistemas.</td></tr>
    <tr><td><b>Complexidade</b></td><td>Médio</td></tr>
@@ -16,7 +16,7 @@
 <table>
    <tr><td colspan="2"><b>Fluxo Principal</b></td></tr>
    <tr><td>Ator</td><td>Sistema</td></tr>
-   <tr><td>1.	Administrador clica no botão “Editar Usuário”.</td><td></td></tr>
+   <tr><td>1.	Administrador solicita edição de cadastro de usuários.</td><td></td></tr>
    <tr><td></td><td>2.	Sistema exibe todos os usuários cadastrados.</td><td></td></tr>
    <tr><td>3.	Administrador seleciona o usuário a ser editado.</td><td></td></tr>
    <tr><td></td><td>4.	Sistema exibe todos os dados do usuário.</td></tr>
@@ -50,5 +50,5 @@
    <tr><td colspan="2">Condição: Administrador não confirma alteração dos dados. </td></tr>
    <tr><td>Ator</td><td>Sistema</td></tr>
    <tr><td>1.  Administrador cancela o preenchimento dos dados.</td><td></td></tr>
-   <tr><td></td><td>2. Sistema volta para o passo 2 do Fluxo Principal. </td></tr>
+   <tr><td></td><td>2. O caso de uso é encerrado. </td></tr>
 </table>
