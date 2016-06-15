@@ -32,4 +32,4 @@ Todos os testes descritos neste projeto pressupõem como configuração incial d
 * [CST21 : Criação de Usuários - Usuário já criado](https://github.com/Prof-Calebe/substituicao/wiki/CST21)
 * [CST22 : Criação de Usuários - Cancela](https://github.com/Prof-Calebe/substituicao/wiki/CST22)
 * [CST23 : Edição de Usuário - Comfirma](https://github.com/Prof-Calebe/substituicao/wiki/CST23)
-* [CST24 : Edição de Usuário - Cancela](https://github.com/Prof-Calebe/substituicao/wiki/CST24)
+* [CST24 : Editar Usuário - Cancelar](https://github.com/Prof-Calebe/substituicao/wiki/CST24)
