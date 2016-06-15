@@ -14,6 +14,7 @@
 </table>
 
 <table>
+   <tr><td colspan="2"><b>Fluxo Principal</b></td></tr>
    <tr><td>Ator</td><td>Sistema</td></tr>
    <tr><td>1.	Administrador clica no botão “Editar Usuário”.</td><td></td></tr>
    <tr><td></td><td>2.	Sistema exibe todos os usuários cadastrados.</td><td></td></tr>
