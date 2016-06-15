@@ -1,4 +1,4 @@
-## CST24 : Edição de Usuário - Cancela
+## CST24 : Editar Usuário - Cancelar
 
 ### Caso de Uso Relacionado
 CSU10
