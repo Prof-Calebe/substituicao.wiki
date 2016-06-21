@@ -13,6 +13,7 @@ Um administrador pode gerenciar as notificações de ausência solicitando a alo
 
 ## Casos de Uso
 
+* [CSU00 - Efetuar Login](https://github.com/Prof-Calebe/substituicao/wiki/CSU00)
 * [CSU01 - Notificar Ausência](https://github.com/Prof-Calebe/substituicao/wiki/CSU01)
 * [CSU02 - Efetuar Alocação](https://github.com/Prof-Calebe/substituicao/wiki/CSU02)
 * [CSU03 - Efetuar Realocação](https://github.com/Prof-Calebe/substituicao/wiki/CSU03)
