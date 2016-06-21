@@ -1,35 +1,35 @@
-# CSU01 - Notificar Ausência
+# CSU01 - Notificar AusÃªncia
 
 <table>
    <tr><td><b>Identificador</b></td><td>CSU01</td></tr>
-   <tr><td><b>Nome</b></td><td>Notificar Ausência</td></tr>
-   <tr><td><b>Atores</b></td><td>Funcionário</td></tr>
-   <tr><td><b>Sumário</b></td><td>Um funcionário notifica que um professor se ausentará. O ator também pode ser o próprio professor.</td></tr>
-   <tr><td><b>Complexidade</b></td><td>Médio</td></tr>
-   <tr><td><b>Regras de Negócio</b></td><td></td></tr>
-   <tr><td><b>Pré-Condições</b></td><td>O funcionário deve estar autenticado no sistema</td></tr>
-   <tr><td><b>Pós-Condições</b></td><td>Uma nova notificação de ausência é cadastrada no sistema.</td></tr>
-   <tr><td><b>Pontos de Inclusão</b></td><td></td></tr>
-   <tr><td><b>Pontos de Extensão</b></td><td></td></tr>
+   <tr><td><b>Nome</b></td><td>Notificar AusÃªncia</td></tr>
+   <tr><td><b>Atores</b></td><td>FuncionÃ¡rio</td></tr>
+   <tr><td><b>SumÃ¡rio</b></td><td>Um funcionÃ¡rio notifica que um professor se ausentarÃ¡. O ator tambÃ©m pode ser o prÃ³prio professor.</td></tr>
+   <tr><td><b>Complexidade</b></td><td>MÃ©dio</td></tr>
+   <tr><td><b>Regras de NegÃ³cio</b></td><td>TODO</td></tr>
+   <tr><td><b>PrÃ©-CondiÃ§Ãµes</b></td><td>O funcionÃ¡rio deve estar autenticado no sistema</td></tr>
+   <tr><td><b>PÃ³s-CondiÃ§Ãµes</b></td><td>Uma nova notificaÃ§Ã£o de ausÃªncia Ã© cadastrada no sistema.</td></tr>
+   <tr><td><b>Pontos de InclusÃ£o</b></td><td></td></tr>
+   <tr><td><b>Pontos de ExtensÃ£o</b></td><td></td></tr>
 </table>
 
 <table>
    <tr><td colspan="2"><b>Fluxo Principal</b></td></tr>
    <tr><td><b>Ator</b></td><td><b>Sistema</b></td></tr>
-   <tr><td>1. Funcionário seleciona a opção de notificar ausência.</td><td></td></tr>
-   <tr><td></td><td>2. Sistema exibe formulário de nova notificação de ausência.</td></tr>
-   <tr><td>3. Funcionário seleciona o professor ausente.</td><td></td></tr>
+   <tr><td>1. FuncionÃ¡rio seleciona a opÃ§Ã£o de notificar ausÃªncia.</td><td></td></tr>
+   <tr><td></td><td>2. Sistema exibe formulÃ¡rio de nova notificaÃ§Ã£o de ausÃªncia.</td></tr>
+   <tr><td>3. FuncionÃ¡rio seleciona o professor ausente.</td><td></td></tr>
    <tr><td></td><td>4. Sistema popula grade do professor.</td></tr>
-   <tr><td>5. Funcionário informa período(s) de ausência, e o motivo.</td><td></td></tr>
-   <tr><td>6. Funcionário confirma envio de seu formulário.</td><td></td></tr>
-   <tr><td></td><td>7. Sistema grava nova notificação de ausência com status "Aguardando Alocação".</td></tr>
-   <tr><td></td><td>8. O caso de uso é encerrado</td></tr>
+   <tr><td>5. Ator informa perÃ­odo(s) de ausÃªncia, o motivo e professores indicados para substituiÃ§Ã£o.</td><td></td></tr>
+   <tr><td>6. FuncionÃ¡rio confirma envio de seu formulÃ¡rio.</td><td></td></tr>
+   <tr><td></td><td>7. Sistema grava nova notificaÃ§Ã£o de ausÃªncia com status "Aguardando AlocaÃ§Ã£o".</td></tr>
+   <tr><td></td><td>8. O caso de uso Ã© encerrado</td></tr>
 </table>
 
 <table>
-   <tr><td colspan="2"><b>Fluxo De Exceção - Passo 6</b></td></tr>
-   <tr><td colspan="2">Condição: Funcionário não informa um motivo.</td></tr>
+   <tr><td colspan="2"><b>Fluxo De ExceÃ§Ã£o - Passo 6</b></td></tr>
+   <tr><td colspan="2">CondiÃ§Ã£o: FuncionÃ¡rio nÃ£o informa um motivo.</td></tr>
    <tr><td><b>Ator</b></td><td><b>Sistema</b></td></tr>
-   <tr><td></td><td>1. Sistema informa ao funcionário que o campo é obrigatório.</td></tr>
+   <tr><td></td><td>1. Sistema informa ao funcionÃ¡rio que o campo Ã© obrigatÃ³rio.</td></tr>
    <tr><td></td><td>2. Retorna ao passo 5 do Fluxo Principal.</td></tr>
 </table>
